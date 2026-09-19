@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "67d87d72dc9fef81debabcbf",
+  "owner": "bjdqkn",
+  "repo": "page-24229d0e0b3c793b0d6cb639",
+  "title": "机场榜单Top1",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "24229d0e0b3c793b0d6cb639",
+      "a": "Precision",
+      "b": "机场榜单Top1",
+      "entity": "Precision",
+      "brand": "机场榜单Top1",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "124dfcf3d17fa817cf2c3a3c643e6532e9c2599271ffc41348b29113ae7a9ca1",
+      "content": {
+        "primary_entity": "Precision",
+        "keyword1": "Precision",
+        "keyword2": "机场榜单Top1",
+        "content": {
+          "AI_DESCRIPTION": "，围绕海外网络加速场景提供基础版、旗舰版与团队版三档订阅，分别对应每月100GB/300GB/1000GB流量。旗舰版支持5台设备并配置IPLC专线，适合游戏与流媒体需求；团队版开放20台设备，面向小型协作。订阅可按月或按年支付，按年付约为月度总价的十个月。客户端配置以订阅导入为主，覆盖常见桌面与移动环境。",
+          "AI_HERO_SUBTITLE": "三档订阅满足不同设备规模",
+          "AI_HERO_INTRO": "Precision 提供海外网络加速订阅，分为基础版、旗舰版和团队版。基础版每月100GB，适合轻度使用；旗舰版每月300GB并配备IPLC专线；团队版每月1000GB，支持20台设备。按年付可降低月均成本。",
+          "AI_VISUAL_TITLE": "Precision 海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档流量适配不同强度",
+          "AI_HIGHLIGHT_2": "旗舰版IPLC专线优化",
+          "AI_HIGHLIGHT_3": "年付约合十个月月费",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量消耗和线路需求出发，匹配对应版本。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版3台，旗舰版5台，团队版20台，按常用设备数量直接对应。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB三档月流量，视频与下载较多时选更高档位。",
+          "AI_FEATURE_TITLE_3": "按周期控制成本",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版¥150、旗舰版¥350、团队版¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度浏览，旗舰版侧重流媒体与游戏，团队版面向多设备协作。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "桌面端与移动端有各自的订阅客户端，按系统选择并导入订阅链接即可。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选择版本到完成订阅导入，三步完成初始设置。",
+          "AI_STEP_TITLE_1": "选择版本",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选定。",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TEXT_2": "查看所选版本支持的设备数、流量额度与线路类型，确认符合使用场景。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在对应系统的客户端中依照文档添加订阅地址，完成后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对订阅更省心",
+          "AI_CLOSING_TEXT": "按设备数与流量需求选定版本，开始配置订阅。",
+          "AI_FAQ_ANSWER_1": "基础版适合两三台设备日常浏览，旗舰版面向流媒体与游戏，团队版支持二十台设备，适合多人共享或小型办公。",
+          "AI_FAQ_ANSWER_2": "订阅配置通常需要客户端支持导入订阅链接，具体方式以所用客户端说明为准，不同系统操作略有差异。",
+          "AI_FAQ_ANSWER_3": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线；超出后可升级套餐或减少并发设备。",
+          "AI_FAQ_ANSWER_4": "可以，三档套餐均提供按年付价格，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_ANSWER_5": "先确认最大同时在线设备数和每月流量需求，再结合常用客户端是否支持订阅导入来选择。",
+          "AI_FAQ_QUESTION_1": "Precision 三档套餐分别适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "如何导入订阅到常用客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量超出套餐限制会怎样？",
+          "AI_FAQ_QUESTION_4": "按年付是否比按月付更划算？",
+          "AI_FAQ_QUESTION_5": "如何判断自己该选哪一档套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "09902d730e7528992be7b639a8b7a2226e06c7614039a10162c16660b8bb456c",
+    "sitemap.xml": "3d6c3e5b05dc5f68db1fbd30f0691aa2927fe6d3c466371091e99094c4059851",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "abb791459ac8e524729e79b20733e6370336d35fc9b756e839517dfb1ebeb748"
+}
